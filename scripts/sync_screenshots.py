@@ -609,10 +609,12 @@ def main() -> int:
             "platform": "Steam",
             "tags": [],
         })
-        # Pick best screenshot as cover (prefer collection=='screenshot')
+        # Pick best screenshot as cover (honors manual cover_shot override in games_config.json)
         ss_only = [s for s in gshots if s["collection"] == "screenshot"]
         pool = ss_only if ss_only else gshots
-        best = max(pool, key=lambda s: s["cover_score"])
+        override_id = ginfo.get("cover_shot")
+        override_match = next((s for s in gshots if s["id"] == override_id), None) if override_id else None
+        best = override_match if override_match else max(pool, key=lambda s: s["cover_score"])
         if generate_cover(gslug, best):
             new_covers += 1
 
@@ -692,7 +694,9 @@ def main() -> int:
     for fslug in featured_slugs:
         gshots = [s for s in shots_by_game.get(fslug, []) if s["collection"] == "screenshot" and s["orig_w"] >= 1920]
         if gshots:
-            best = max(gshots, key=lambda s: s["cover_score"])
+            override_id = games_cfg.get(fslug, {}).get("cover_shot")
+            override_match = next((s for s in gshots if s["id"] == override_id), None) if override_id else None
+            best = override_match if override_match else max(gshots, key=lambda s: s["cover_score"])
             hero_candidates.append({
                 "g": fslug,
                 "name": games_cfg[fslug]["name_zh"],

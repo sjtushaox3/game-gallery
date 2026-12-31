@@ -250,7 +250,7 @@
     "743390": "distraint-2"
   },
   "games": {
-    "persona-5-royal": { "name_zh": "女神异闻录5 皇家版", "name_en": "Persona 5 Royal", "genre": "rpg", "platform": "Steam", "tags": ["JRPG", "回合制", "潮酷"] },
+    "persona-5-royal": { "name_zh": "女神异闻录5 皇家版", "name_en": "Persona 5 Royal", "genre": "rpg", "platform": "Steam", "tags": ["JRPG", "回合制", "潮酷"], "cover_shot": "95bc8952f1d5" },
     "pathfinder-wrath-of-the-righteous": { "name_zh": "开拓者：正义之怒", "name_en": "Pathfinder: Wrath of the Righteous", "genre": "rpg", "platform": "Steam / Epic", "tags": ["CRPG", "奇幻", "策略"] },
     "skyrim-special-edition": { "name_zh": "上古卷轴5：天际 特别版", "name_en": "The Elder Scrolls V: Skyrim Special Edition", "genre": "rpg", "platform": "Steam", "tags": ["开放世界", "ARPG", "Mod"] },
     "fallout-4": { "name_zh": "辐射4", "name_en": "Fallout 4", "genre": "rpg", "platform": "Steam", "tags": ["开放世界", "废土", "射击RPG"] },
