@@ -1,0 +1,244 @@
+{
+  "steam_userdata_roots": [
+    "D:/steam/userdata"
+  ],
+  "steam_nonsteam_map": {
+    "11512572159499173888": {
+      "game_slug": "watch-dogs-2",
+      "platform": "Ubisoft"
+    },
+    "12195686364330590208": {
+      "game_slug": "mafia-definitive-edition",
+      "platform": "Epic"
+    },
+    "17224345026377547776": {
+      "game_slug": "pathfinder-wrath-of-the-righteous",
+      "platform": "Epic"
+    }
+  },
+  "extra_sources": [
+    {
+      "id": "uncharted-pictures",
+      "path": "C:/Users/10498/Pictures/Screenshots",
+      "glob": "screenshot_*.png",
+      "game_slug": "uncharted-legacy-of-thieves",
+      "platform": "本地/PC",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "uncharted-saved",
+      "path": "C:/Users/10498/Saved Games/Uncharted Legacy of Thieves Collection/screenshots",
+      "glob": "*.png",
+      "game_slug": "uncharted-legacy-of-thieves",
+      "platform": "本地/PC",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "dq11s-epic",
+      "path": "C:/Users/10498/Pictures/DRAGON QUEST XI S",
+      "recursive": true,
+      "glob": "*.png",
+      "game_slug": "dragon-quest-xi-s",
+      "platform": "Epic",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "monument-valley-1",
+      "path": "C:/Users/10498/Pictures/MV1",
+      "glob": "*.png",
+      "game_slug": "monument-valley",
+      "platform": "Steam",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "ubisoft-riders-republic",
+      "path": "C:/Users/10498/Pictures/UbisoftConnect/Riders Republic Steam",
+      "glob": "*.jpg",
+      "game_slug": "riders-republic",
+      "platform": "Ubisoft",
+      "collection": "screenshot",
+      "priority": 80
+    },
+    {
+      "id": "ubisoft-watch-dogs-2",
+      "path": "C:/Users/10498/Pictures/UbisoftConnect/看门狗2",
+      "glob": "*.jpg",
+      "game_slug": "watch-dogs-2",
+      "platform": "Ubisoft",
+      "collection": "screenshot",
+      "priority": 85
+    },
+    {
+      "id": "videos-captures-super-bunny-man",
+      "path": "C:/Users/10498/Videos/Captures",
+      "glob": "Super Bunny Man*.png",
+      "game_slug": "super-bunny-man",
+      "platform": "Xbox Game Bar",
+      "collection": "screenshot",
+      "priority": 90
+    },
+    {
+      "id": "battlefield-v-docs",
+      "path": "C:/Users/10498/Documents/Battlefield V/Screenshots",
+      "glob": "*.*",
+      "game_slug": "battlefield-v",
+      "platform": "EA",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "mass-effect-le-docs",
+      "path": "C:/Users/10498/Documents/BioWare/Mass Effect Legendary Edition/ScreenShots",
+      "glob": "*.*",
+      "game_slug": "mass-effect-legendary-edition",
+      "platform": "EA",
+      "collection": "screenshot",
+      "priority": 110
+    },
+    {
+      "id": "skyrim-se-photos",
+      "path": "C:/Users/10498/Documents/My Games/Skyrim Special Edition/Photos",
+      "glob": "*.png",
+      "game_slug": "skyrim-special-edition",
+      "platform": "Steam",
+      "collection": "screenshot",
+      "priority": 110
+    },
+    {
+      "id": "nfs-heat-docs",
+      "path": "C:/Users/10498/Documents/Need for Speed Heat/Screenshots",
+      "glob": "*.*",
+      "game_slug": "need-for-speed-heat",
+      "platform": "EA",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "potion-craft-appdata",
+      "path": "C:/Users/10498/AppData/LocalLow/niceplay games/Potion Craft/Screenshots",
+      "glob": "*.png",
+      "game_slug": "potion-craft",
+      "platform": "Steam",
+      "collection": "screenshot",
+      "priority": 110
+    },
+    {
+      "id": "yakuza-lad-album",
+      "path": "C:/Users/10498/AppData/Local/SEGA/Yakuza Like a Dragon/album",
+      "glob": "*.jpg",
+      "game_slug": "yakuza-like-a-dragon",
+      "platform": "Steam",
+      "collection": "ingame_album",
+      "priority": 95
+    },
+    {
+      "id": "shelldiver-appdata",
+      "path": "C:/Users/10498/AppData/Roaming/Shelldiver/screenshots",
+      "glob": "*.png",
+      "game_slug": "shelldiver",
+      "platform": "Steam",
+      "collection": "screenshot",
+      "priority": 80
+    },
+    {
+      "id": "pathfinder-photomode",
+      "path": "C:/Users/10498/Pictures/Pathfinder Wrath Of The Righteous",
+      "glob": "*.jpg",
+      "game_slug": "pathfinder-wrath-of-the-righteous",
+      "platform": "Epic",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "minecraft-hmcl-fog",
+      "path": "C:/HMCL-3.5.5/externalgames/雾中人something is wrong/versions/Something is wrong 2.7-1/screenshots",
+      "glob": "*.png",
+      "game_slug": "minecraft-something-is-wrong",
+      "platform": "Minecraft (HMCL)",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "wd2-ingame-phone",
+      "path": "C:/Users/10498/Documents/My Games/Watch_Dogs 2/LocalStorage0",
+      "glob": "*.jpg",
+      "game_slug": "watch-dogs-2",
+      "platform": "Ubisoft",
+      "collection": "ingame_album",
+      "priority": 70
+    },
+    {
+      "id": "before-your-eyes-blink",
+      "path": "C:/Users/10498/AppData/LocalLow/Goodbye World/Before Your Eyes/screenshots",
+      "glob": "*.png",
+      "game_slug": "before-your-eyes",
+      "platform": "Steam",
+      "collection": "memory_art",
+      "priority": 70
+    },
+    {
+      "id": "gta-v-clips",
+      "path": "C:/Users/10498/Documents/Rockstar Games/GTA V/videos/clips",
+      "glob": "*.jpg",
+      "game_slug": "gta-v",
+      "platform": "Rockstar",
+      "collection": "clip_thumb",
+      "priority": 60
+    },
+    {
+      "id": "manual-farcry5",
+      "files": [
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图 2024-07-23 212455.png"
+      ],
+      "game_slug": "far-cry-5",
+      "platform": "Ubisoft",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "manual-octopath-1",
+      "files": [
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(1).png",
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(6).png",
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(7).png",
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(8).png",
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(10).png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-01-06.png"
+      ],
+      "game_slug": "octopath-traveler",
+      "platform": "Steam",
+      "collection": "screenshot",
+      "priority": 100
+    },
+    {
+      "id": "manual-watch-dogs-2",
+      "files": [
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(11).png",
+        "C:/Users/10498/Pictures/Screenshots/屏幕截图(12).png",
+        "C:/Users/10498/Pictures/Screenshots/微信截图_20240626212301.png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26.png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26 (1).png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26 (2).png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26 (3).png",
+        "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26 (4).png"
+      ],
+      "game_slug": "watch-dogs-2",
+      "platform": "Ubisoft",
+      "collection": "screenshot",
+      "priority": 105
+    }
+  ],
+  "watch_folders_info": [
+    "C:/Users/10498/Pictures/Frostpunk",
+    "C:/Users/10498/Pictures/No Mans Sky",
+    "C:/Users/10498/Pictures/UbisoftConnect",
+    "C:/Users/10498/Pictures/DRAGON QUEST XI S",
+    "C:/Users/10498/Pictures/Screenshots",
+    "C:/Users/10498/Videos/Captures",
+    "D:/steam/userdata"
+  ]
+}
