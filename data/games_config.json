@@ -205,7 +205,49 @@
     "1966720": "lethal-company",
     "1943950": "escape-the-backrooms",
     "3080380": "violent-horror-stories",
-    "1045720": "the-coma-2"
+    "1045720": "the-coma-2",
+
+    "391540": "undertale",
+    "1321440": "cassette-beasts",
+    "598700": "the-vagrant",
+    "705280": "hakoniwa-explorer-plus",
+    "846110": "the-friends-of-ringo-ishikawa",
+
+    "1627570": "the-plucky-squire",
+    "1087760": "the-gunk",
+    "969990": "spongebob-bfbb-rehydrated",
+    "609320": "far-lone-sails",
+    "1205170": "super-magbot",
+    "889510": "senran-kagura-burst-renewal",
+    "909820": "songbird-symphony",
+
+    "683320": "gris",
+    "1449690": "the-walking-dead-definitive",
+    "1182620": "impostor-factory",
+    "337340": "finding-paradise",
+    "327410": "a-bird-story",
+    "2159210": "to-the-moon-beach-episode",
+    "1467920": "a-guidebook-of-babel",
+    "4150720": "drunken-goddess-reflux",
+
+    "2721890": "ooo",
+    "990630": "the-last-campfire",
+    "466630": "the-pedestrian",
+    "1338580": "mcpixel-3",
+
+    "1584090": "touhou-mystias-izakaya",
+    "2103130": "matchmaking-inc",
+    "2431880": "high-sea-saga-dx",
+
+    "1092790": "inscryption",
+    "1755830": "astrea-six-sided-oracles",
+    "1102190": "monster-train",
+
+    "785790": "what-the-golf",
+
+    "304430": "inside",
+    "395170": "distraint-deluxe",
+    "743390": "distraint-2"
   },
   "games": {
     "persona-5-royal": { "name_zh": "女神异闻录5 皇家版", "name_en": "Persona 5 Royal", "genre": "rpg", "platform": "Steam", "tags": ["JRPG", "回合制", "潮酷"] },
@@ -340,6 +382,48 @@
     "lethal-company": { "name_zh": "致命公司", "name_en": "Lethal Company", "genre": "horror", "platform": "Steam", "tags": ["多人联机", "捡垃圾", "恐怖喜剧"] },
     "escape-the-backrooms": { "name_zh": "逃离后室", "name_en": "Escape the Backrooms", "genre": "horror", "platform": "Steam", "tags": ["后室", "多人联机", "怪核"] },
     "violent-horror-stories": { "name_zh": "暴力恐怖故事集", "name_en": "Violent Horror Stories: anthology", "genre": "horror", "platform": "Steam", "tags": ["短篇合集", "复古恐怖"] },
-    "the-coma-2": { "name_zh": "昏迷2：恶毒姐妹", "name_en": "The Coma 2: Vicious Sisters", "genre": "horror", "platform": "Steam", "tags": ["校园恐怖", "横版追逐", "手绘"] }
+    "the-coma-2": { "name_zh": "昏迷2：恶毒姐妹", "name_en": "The Coma 2: Vicious Sisters", "genre": "horror", "platform": "Steam", "tags": ["校园恐怖", "横版追逐", "手绘"] },
+
+    "undertale": { "name_zh": "传说之下 Undertale", "name_en": "Undertale", "genre": "rpg", "platform": "Steam", "tags": ["像素", "神作", "多结局"] },
+    "cassette-beasts": { "name_zh": "磁带妖怪", "name_en": "Cassette Beasts", "genre": "rpg", "platform": "Steam", "tags": ["捉宠", "像素", "开放世界"] },
+    "the-vagrant": { "name_zh": "流浪者", "name_en": "The Vagrant", "genre": "rpg", "platform": "Steam", "tags": ["横版ARPG", "手绘", "奇幻"] },
+    "hakoniwa-explorer-plus": { "name_zh": "箱庭探险者Plus", "name_en": "Hakoniwa Explorer Plus", "genre": "rpg", "platform": "Steam", "tags": ["像素", "动作RPG"] },
+    "the-friends-of-ringo-ishikawa": { "name_zh": "石川林檎的朋友们", "name_en": "The friends of Ringo Ishikawa", "genre": "rpg", "platform": "Steam", "tags": ["像素", "校园", "开放箱庭"] },
+
+    "the-plucky-squire": { "name_zh": "勇敢小骑士", "name_en": "The Plucky Squire", "genre": "action-adventure", "platform": "Steam", "tags": ["绘本", "2D/3D切换", "冒险"] },
+    "the-gunk": { "name_zh": "粘液", "name_en": "The Gunk", "genre": "action-adventure", "platform": "Steam", "tags": ["科幻探索", "治愈"] },
+    "spongebob-bfbb-rehydrated": { "name_zh": "海绵宝宝：比基尼海滩之战", "name_en": "SpongeBob SquarePants: BFBB - Rehydrated", "genre": "action-adventure", "platform": "Steam", "tags": ["3D平台", "经典"] },
+    "far-lone-sails": { "name_zh": "远方：孤帆", "name_en": "FAR: Lone Sails", "genre": "action-adventure", "platform": "Steam", "tags": ["末世旅途", "氛围", "唯美"] },
+    "super-magbot": { "name_zh": "超级磁力机器人", "name_en": "Super Magbot", "genre": "action-adventure", "platform": "Steam", "tags": ["像素", "高难平台", "磁力"] },
+    "senran-kagura-burst-renewal": { "name_zh": "闪乱神乐 Burst Re:Newal", "name_en": "SENRAN KAGURA Burst Re:Newal", "genre": "action-adventure", "platform": "Steam", "tags": ["动作", "无双"] },
+    "songbird-symphony": { "name_zh": "鸟鸣交响曲", "name_en": "Songbird Symphony", "genre": "action-adventure", "platform": "Steam", "tags": ["像素", "音游", "治愈"] },
+
+    "gris": { "name_zh": "GRIS", "name_en": "GRIS", "genre": "narrative", "platform": "Steam", "tags": ["水彩艺术", "唯美", "情感"] },
+    "the-walking-dead-definitive": { "name_zh": "行尸走肉：终极版", "name_en": "The Walking Dead: The Telltale Definitive Series", "genre": "narrative", "platform": "Steam", "tags": ["互动电影", "催泪", "丧尸"] },
+    "impostor-factory": { "name_zh": "影子工厂", "name_en": "Impostor Factory", "genre": "narrative", "platform": "Steam", "tags": ["像素", "去月球系列", "催泪"] },
+    "finding-paradise": { "name_zh": "寻找天堂", "name_en": "Finding Paradise", "genre": "narrative", "platform": "Steam", "tags": ["像素", "去月球系列", "催泪"] },
+    "a-bird-story": { "name_zh": "鸟的故事", "name_en": "A Bird Story", "genre": "narrative", "platform": "Steam", "tags": ["像素", "去月球系列", "无言"] },
+    "to-the-moon-beach-episode": { "name_zh": "去月球系列海滩特别篇", "name_en": "Just a To the Moon Series Beach Episode", "genre": "narrative", "platform": "Steam", "tags": ["像素", "去月球系列"] },
+    "a-guidebook-of-babel": { "name_zh": "巴别号漫游指南", "name_en": "A Guidebook of Babel", "genre": "narrative", "platform": "Steam", "tags": ["蝴蝶效应", "手绘", "奇幻"] },
+    "drunken-goddess-reflux": { "name_zh": "酒鬼女神的酒诡", "name_en": "Drunken Goddess Reflux", "genre": "narrative", "platform": "Steam", "tags": ["冒险", "独立"] },
+
+    "ooo": { "name_zh": "Öoo", "name_en": "Öoo", "genre": "puzzle", "platform": "Steam", "tags": ["平台解谜", "创意", "炸弹虫"] },
+    "the-last-campfire": { "name_zh": "最后的篝火", "name_en": "The Last Campfire", "genre": "puzzle", "platform": "Steam", "tags": ["治愈", "探索解谜", "童话"] },
+    "the-pedestrian": { "name_zh": "路人", "name_en": "The Pedestrian", "genre": "puzzle", "platform": "Steam", "tags": ["路标解谜", "创意"] },
+    "mcpixel-3": { "name_zh": "像素哥3", "name_en": "McPixel 3", "genre": "puzzle", "platform": "Steam", "tags": ["像素", "无厘头", "点击解谜"] },
+
+    "touhou-mystias-izakaya": { "name_zh": "东方夜雀食堂", "name_en": "Touhou Mystia's Izakaya", "genre": "simulation", "platform": "Steam", "tags": ["东方", "像素", "料理经营"] },
+    "matchmaking-inc": { "name_zh": "中国式相亲", "name_en": "Matchmaking Inc.", "genre": "simulation", "platform": "Steam", "tags": ["国产", "养成", "经营"] },
+    "high-sea-saga-dx": { "name_zh": "大海贼探险物语DX", "name_en": "High Sea Saga DX", "genre": "simulation", "platform": "Steam", "tags": ["开罗", "像素", "航海"] },
+
+    "inscryption": { "name_zh": "邪恶冥刻", "name_en": "Inscryption", "genre": "strategy-roguelike", "platform": "Steam", "tags": ["卡牌肉鸽", "Meta", "神作"] },
+    "astrea-six-sided-oracles": { "name_zh": "阿斯特赖亚：六面神谕", "name_en": "Astrea: Six-Sided Oracles", "genre": "strategy-roguelike", "platform": "Steam", "tags": ["骰子肉鸽", "手绘", "DBG"] },
+    "monster-train": { "name_zh": "怪物火车", "name_en": "Monster Train", "genre": "strategy-roguelike", "platform": "Steam", "tags": ["卡牌肉鸽", "多层防守", "DBG"] },
+
+    "what-the-golf": { "name_zh": "这是高尔夫吗？", "name_en": "WHAT THE GOLF?", "genre": "party", "platform": "Steam", "tags": ["搞怪", "物理", "爆笑"] },
+
+    "inside": { "name_zh": "INSIDE", "name_en": "INSIDE", "genre": "horror", "platform": "Steam", "tags": ["黑暗氛围", "平台解谜", "神作"] },
+    "distraint-deluxe": { "name_zh": "扣押", "name_en": "DISTRAINT: Deluxe Edition", "genre": "horror", "platform": "Steam", "tags": ["心理恐怖", "像素", "人性"] },
+    "distraint-2": { "name_zh": "扣押2", "name_en": "DISTRAINT 2", "genre": "horror", "platform": "Steam", "tags": ["心理恐怖", "像素", "剧情"] }
   }
 }

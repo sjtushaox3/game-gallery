@@ -2435,5 +2435,699 @@
       "Indie",
       "RPG"
     ]
+  },
+  "1087760": {
+    "appid": "1087760",
+    "resolved": true,
+    "name_zh": "The Gunk",
+    "genres_zh": [
+      "动作",
+      "冒险"
+    ],
+    "short_desc_zh": "《The Gunk》的主角Rani是勇敢的太空搬运工双人组之一，靠着辛勤工作勉强维持生计的两人偶然来到了一个生机勃勃的未开发星球。他们来此寻找有价值的资源，看起来这次是中了头彩……",
+    "release_date": "2022 年 4 月 29 日",
+    "developers": [
+      "Image & Form Games"
+    ],
+    "name_en": "The Gunk",
+    "genres_en": [
+      "Action",
+      "Adventure"
+    ]
+  },
+  "1092790": {
+    "appid": "1092790",
+    "resolved": true,
+    "name_zh": "邪恶冥刻",
+    "genres_zh": [
+      "冒险",
+      "独立",
+      "策略"
+    ],
+    "short_desc_zh": "《邪恶冥刻Inscryption》是一部墨黑色卡片主题的冒险史诗，融合了Roguelike牌组构建、密室逃脱以及心理恐怖元素，为玩家献上一杯血腥的冰沙奶昔。比玩法更黑暗的，是卡牌上冥刻的内容……",
+    "release_date": "2021 年 10 月 19 日",
+    "developers": [
+      "Daniel Mullins Games"
+    ],
+    "name_en": "Inscryption",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "Strategy"
+    ]
+  },
+  "1102190": {
+    "appid": "1102190",
+    "resolved": true,
+    "name_zh": "Monster Train",
+    "genres_zh": [
+      "策略"
+    ],
+    "short_desc_zh": "《怪物火车》是一款特别的 Roguelike 卡牌构筑策略类游戏。登上前往地狱的火车，巧妙地运用战术来守卫多个纵向战场。多名玩家实时竞技，无限重玩的游戏机制，《怪物火车》能够随时为您带来欢乐。",
+    "release_date": "2020 年 5 月 21 日",
+    "developers": [
+      "Shiny Shoe"
+    ],
+    "name_en": "Monster Train",
+    "genres_en": [
+      "Strategy"
+    ]
+  },
+  "1182620": {
+    "appid": "1182620",
+    "resolved": true,
+    "name_zh": "Impostor Factory《影子工厂》",
+    "genres_zh": [
+      "冒险",
+      "休闲",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "时间循环悲喜剧，谋杀悬疑蒙太奇，外加多人伤亡以及一只可疑的喵。又酸又甜外焦里嫩，由《去月球》作者带来的走心之作。",
+    "release_date": "2021 年 9 月 30 日",
+    "developers": [
+      "Freebird Games"
+    ],
+    "name_en": "Impostor Factory",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "1205170": {
+    "appid": "1205170",
+    "resolved": true,
+    "name_zh": "Super Magbot",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "一款别出心裁的 2D 平台游戏。不能跳跃，而是要运用磁力，以速度和技巧跨越每一个关卡。享受经典的 16 位游戏氛围，完成具挑战性的成就，一路争夺全球排行榜上的霸主地位。",
+    "release_date": "2021 年 6 月 22 日",
+    "developers": [
+      "Astral Pixel"
+    ],
+    "name_en": "Super Magbot",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "1321440": {
+    "appid": "1321440",
+    "resolved": true,
+    "name_zh": "Cassette Beasts 磁带妖怪",
+    "genres_zh": [
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "在这款开放世界角色扮演游戏中，尽情收集各路新奇怪物，在回合制战斗中变身吧。现已推出多人模式，可以线上同乐哦！《磁带妖怪》特有的融合系统，可将任意怪物形态两两组合，从而创造出独一无二的强大新怪物！",
+    "release_date": "2023 年 4 月 26 日",
+    "developers": [
+      "Bytten Studio"
+    ],
+    "name_en": "Cassette Beasts",
+    "genres_en": [
+      "Indie",
+      "RPG"
+    ]
+  },
+  "1338580": {
+    "appid": "1338580",
+    "resolved": true,
+    "name_zh": "像素哥3",
+    "genres_zh": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "short_desc_zh": "《像素哥三代（McPixel 3）》是一款让你大开眼界的拯救世界游戏，游戏中你要操作半吊子主角一次次通过既无厘头又滑稽的非常规方法避免一场场灾难。",
+    "release_date": "2022 年 11 月 14 日",
+    "developers": [
+      "Sos Sosowski"
+    ],
+    "name_en": "McPixel 3",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ]
+  },
+  "1449690": {
+    "appid": "1449690",
+    "resolved": true,
+    "name_zh": "The Walking Dead: The Telltale Definitive Series",
+    "genres_zh": [
+      "冒险"
+    ],
+    "short_desc_zh": "The Walking Dead: The Telltale Definitive Series 内含全 4 季游戏、400 Days 和 The Walking Dead:Michonne，共有 23 个不同章节、超过 50 小时的游戏内",
+    "release_date": "2020 年 10 月 29 日",
+    "developers": [
+      "Skybound Games"
+    ],
+    "name_en": "The Walking Dead: The Telltale Definitive Series",
+    "genres_en": [
+      "Adventure"
+    ]
+  },
+  "1467920": {
+    "appid": "1467920",
+    "resolved": true,
+    "name_zh": "巴别号漫游指南",
+    "genres_zh": [
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "一款以蝴蝶效应为核心的剧情冒险游戏。你将登上名为巴别号的奇幻巨轮，经历一段光怪陆离的转世之旅……旅人的心愿与遗憾在此交织，而你，准备好拿起钢笔，去改写他们经历的一切了吗？",
+    "release_date": "2023 年 8 月 2 日",
+    "developers": [
+      "StarryStarry"
+    ],
+    "name_en": "A Guidebook of Babel",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "1584090": {
+    "appid": "1584090",
+    "resolved": true,
+    "name_zh": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+    "genres_zh": [
+      "休闲",
+      "独立",
+      "角色扮演",
+      "模拟"
+    ],
+    "short_desc_zh": "年轻的夜雀妖怪米斯蒂娅·萝蕾拉有一个梦想，成为最受欢迎的烧烤屋老板娘。她日复一日的努力研究料理，一点一点存钱…突然有一天，某个可怕的客人上门，摧毁了她的梦想，还让她背上巨大的债务…这是一部饱含人情味的幻想乡烧烤屋经营物语。交流群：31472",
+    "release_date": "2021 年 10 月 1 日",
+    "developers": [
+      "二色幽紫蝶",
+      "Re零同人社"
+    ],
+    "name_en": "Touhou Mystia's Izakaya",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ]
+  },
+  "1627570": {
+    "appid": "1627570",
+    "resolved": true,
+    "name_zh": "勇敢小骑士",
+    "genres_zh": [
+      "冒险"
+    ],
+    "short_desc_zh": "原本存在于故事书里的角色突然意识到书页之外有个三维的世界，而他们必须在2D与3D的领域之间跳跃穿梭才能拯救他们的朋友，我们迷人的动作冒险游戏也就开始于此。",
+    "release_date": "2024 年 9 月 17 日",
+    "developers": [
+      "All Possible Futures"
+    ],
+    "name_en": "The Plucky Squire",
+    "genres_en": [
+      "Adventure"
+    ]
+  },
+  "1755830": {
+    "appid": "1755830",
+    "resolved": true,
+    "name_zh": "Astrea: Six-Sided Oracles",
+    "genres_zh": [
+      "休闲",
+      "独立",
+      "策略"
+    ],
+    "short_desc_zh": "《阿斯特赖亚》是一款骰子构筑元素的类Rogue游戏，在卡牌构筑的基础上进行改造，使用骰子代替卡牌，并引入独特的双重“伤害”系统：净化与腐化。构筑强力的骰子池，控制腐化蔓延，净化阿斯特赖亚，拯救整个星系。",
+    "release_date": "2023 年 9 月 21 日",
+    "developers": [
+      "Little Leo Games"
+    ],
+    "name_en": "Astrea: Six-Sided Oracles",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ]
+  },
+  "2103130": {
+    "appid": "2103130",
+    "resolved": true,
+    "name_zh": "中国式相亲",
+    "genres_zh": [],
+    "short_desc_zh": "生活处处碰壁的主角，来到“鹊桥市”接手母亲濒临破产的相亲会所，在不靠谱的二舅与形形色色店员的帮助下，试图重新登顶红娘行业No.1。《中国式相亲》是一款现代都市为背景，结合了恋爱养成及模拟经营等玩法的男性向恋爱模拟游戏。",
+    "release_date": "2025 年 1 月 20 日",
+    "developers": [
+      "Wave Games"
+    ],
+    "name_en": "Matchmaking Inc.",
+    "genres_en": []
+  },
+  "2159210": {
+    "appid": "2159210",
+    "resolved": true,
+    "name_zh": "Just a To the Moon Series Beach Episode 《去月球系列海滩特别篇》",
+    "genres_zh": [
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "《去月球》《寻找天堂》和《影子工厂》的海滩特别篇。就这样吗？？……嗯，就是这么回事。",
+    "release_date": "2024 年 9 月 20 日",
+    "developers": [
+      "Freebird Games"
+    ],
+    "name_en": "Just a To the Moon Series Beach Episode",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "2431880": {
+    "appid": "2431880",
+    "resolved": true,
+    "name_zh": "大海贼探险物语DX (High Sea Saga DX)",
+    "genres_zh": [
+      "休闲",
+      "独立",
+      "角色扮演",
+      "模拟",
+      "策略"
+    ],
+    "short_desc_zh": "梦与希望的海贼养成战斗游戏开拓小岛、改造船内能够让你体验理想中的海贼人生",
+    "release_date": "2023 年 8 月 30 日",
+    "developers": [
+      "Kairosoft Co.,Ltd"
+    ],
+    "name_en": "High Sea Saga DX",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ]
+  },
+  "2721890": {
+    "appid": "2721890",
+    "resolved": true,
+    "name_zh": "Öoo",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "炸弹毛毛虫的大冒险！ 《Öoo》是一款探索解谜平台游戏，在这个可爱又略显奇妙的世界中，探索炸弹的各种使用方式吧！",
+    "release_date": "2025 年 8 月 7 日",
+    "developers": [
+      "NamaTakahashi",
+      "tiny cactus studio",
+      "Tsuyomi"
+    ],
+    "name_en": "Öoo",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "304430": {
+    "appid": "304430",
+    "resolved": true,
+    "name_zh": "INSIDE",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "孤身一人并遭到追击，一个男孩发现自己深深陷入了一个黑暗计划。",
+    "release_date": "2016 年 7 月 7 日",
+    "developers": [
+      "Playdead"
+    ],
+    "name_en": "INSIDE",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "327410": {
+    "appid": "327410",
+    "resolved": true,
+    "name_zh": "A Bird Story",
+    "genres_zh": [
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "An experimental short from the creator of To the Moon &amp; Finding Paradise: A simple &amp; surreal 1-hour interactive ",
+    "release_date": "2014 年 11 月 7 日",
+    "developers": [
+      "Freebird Games"
+    ],
+    "name_en": "A Bird Story",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "337340": {
+    "appid": "337340",
+    "resolved": true,
+    "name_zh": "Finding Paradise《寻找天堂》",
+    "genres_zh": [
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "这是一个讲述两个博士借由改变记忆为弥留之际的人们完成他们人生最后愿望的故事。这是《去月球》的续集，但也可以单独玩。",
+    "release_date": "2017 年 12 月 14 日",
+    "developers": [
+      "Freebird Games"
+    ],
+    "name_en": "Finding Paradise",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "391540": {
+    "appid": "391540",
+    "resolved": true,
+    "name_zh": "Undertale",
+    "genres_zh": [
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
+    "release_date": "2015 年 9 月 15 日",
+    "developers": [
+      "tobyfox"
+    ],
+    "name_en": "Undertale",
+    "genres_en": [
+      "Indie",
+      "RPG"
+    ]
+  },
+  "395170": {
+    "appid": "395170",
+    "resolved": true,
+    "name_zh": "DISTRAINT: Deluxe Edition",
+    "genres_zh": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "short_desc_zh": "DISTRAINT是一款发售于PC平台的2D惊悚解谜游戏. 为了稳固自己在财务公司的职位，他强行收取了一位负债老人的财产。从那个时刻开始，他逐渐开始反思自己的人生价值（Price）何在。",
+    "release_date": "2015 年 10 月 21 日",
+    "developers": [
+      "Jesse Makkonen"
+    ],
+    "name_en": "DISTRAINT: Deluxe Edition",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ]
+  },
+  "4150720": {
+    "appid": "4150720",
+    "resolved": true,
+    "name_zh": "酒鬼女神的酒诡",
+    "genres_zh": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "short_desc_zh": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+    "release_date": "2026 年 12 月 8 日",
+    "developers": [
+      "Alliance Arts",
+      "WHO YOU"
+    ],
+    "name_en": "Drunken Goddess Reflux",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ]
+  },
+  "466630": {
+    "appid": "466630",
+    "resolved": true,
+    "name_zh": "The Pedestrian",
+    "genres_zh": [
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "I can see the signs in my sleep now, always guiding me closer. Will this really work? Have we almost achieved the imposs",
+    "release_date": "2020 年 1 月 29 日",
+    "developers": [
+      "Skookum Arts"
+    ],
+    "name_en": "The Pedestrian",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "598700": {
+    "appid": "598700",
+    "resolved": true,
+    "name_zh": "流浪者",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "《流浪者》是一款2D动作RPG。你将扮演流浪的女剑士薇薇安，在踏上秘银岛寻找家族下落的路途中经历各种挑战和凶险，最后找到自己身世的真相。",
+    "release_date": "2018 年 7 月 13 日",
+    "developers": [
+      "O.T.K Games"
+    ],
+    "name_en": "The Vagrant",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "609320": {
+    "appid": "609320",
+    "resolved": true,
+    "name_zh": "FAR: Lone Sails",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "在散布着衰落文明遗迹的干涸海床上穿行。让自己独特的小车不断前行，克服重重的障碍，抵御危险的天气。你能行多远？你能找到什么？",
+    "release_date": "2018 年 5 月 17 日",
+    "developers": [
+      "Okomotive"
+    ],
+    "name_en": "FAR: Lone Sails",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "683320": {
+    "appid": "683320",
+    "resolved": true,
+    "name_zh": "GRIS",
+    "genres_zh": [
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "Gris是一个充满希望的小姑娘，她由于生活中痛苦的经历而迷失于自己的世界里。",
+    "release_date": "2018 年 12 月 13 日",
+    "developers": [
+      "Nomada Studio"
+    ],
+    "name_en": "GRIS",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "705280": {
+    "appid": "705280",
+    "resolved": true,
+    "name_zh": "箱庭探险者Plus",
+    "genres_zh": [
+      "动作",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "前所未有的高自由度点绘动作游戏，每个场景都是45度斜俯视角小方格组成，作为一位勇士和各种可爱的女性怪物战斗，一群可爱的小女孩在等着打，踢，包你，再吸你的血，然后把你吃掉。快来这奇妙世界开始香艳刺激的旅程吧！",
+    "release_date": "2018 年 6 月 6 日",
+    "developers": [
+      "suxamethonium"
+    ],
+    "name_en": "Hakoniwa Explorer Plus",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "743390": {
+    "appid": "743390",
+    "resolved": true,
+    "name_zh": "DISTRAINT 2",
+    "genres_zh": [
+      "冒险",
+      "休闲",
+      "独立"
+    ],
+    "short_desc_zh": "在前作中，Price出卖了自己的人性成为了McDade, Bruton &amp; Moore的合伙人，并最终走向死亡的终局。 DISTRAINT 2延续了前作的剧情，讲述了一个关于寻回希望与自我的故事。",
+    "release_date": "2018 年 11 月 13 日",
+    "developers": [
+      "Jesse Makkonen"
+    ],
+    "name_en": "DISTRAINT 2",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ]
+  },
+  "785790": {
+    "appid": "785790",
+    "resolved": true,
+    "name_zh": "WHAT THE GOLF?",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "休闲",
+      "独立",
+      "模拟"
+    ],
+    "short_desc_zh": "这款不正经的基于物理学的高尔夫模仿游戏，每一种高尔夫球场都会给玩家一种意想不到的全新惊喜，有些是异想天开的或捧腹大笑的，有些则是是荒诞不经的，以至于你都会问自己：这是个什么东西？",
+    "release_date": "2020 年 10 月 22 日",
+    "developers": [
+      "Triband"
+    ],
+    "name_en": "WHAT THE GOLF?",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+    ]
+  },
+  "846110": {
+    "appid": "846110",
+    "resolved": true,
+    "name_zh": "The friends of Ringo Ishikawa",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "独立",
+      "角色扮演"
+    ],
+    "short_desc_zh": "高中不良少年团伙头目石河倫吾，将和他最好的朋友们一起，试着度过毕业前最后的一个秋天。",
+    "release_date": "2018 年 5 月 17 日",
+    "developers": [
+      "yeo"
+    ],
+    "name_en": "The friends of Ringo Ishikawa",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ]
+  },
+  "889510": {
+    "appid": "889510",
+    "resolved": true,
+    "name_zh": "SENRAN KAGURA Burst Re:Newal",
+    "genres_zh": [
+      "动作"
+    ],
+    "short_desc_zh": "爆乳超级格斗“闪乱神乐”系列原点作品，值得纪念的第1作《闪乱神乐 -少女们的真影-》，包含其内容的第2作《闪乱神乐 Burst -红莲的少女们-》终于HD化，登陆Steam舞台！",
+    "release_date": "2019 年 1 月 22 日",
+    "developers": [
+      "Tamsoft"
+    ],
+    "name_en": "SENRAN KAGURA Burst Re:Newal",
+    "genres_en": [
+      "Action"
+    ]
+  },
+  "909820": {
+    "appid": "909820",
+    "resolved": true,
+    "name_zh": "Songbird Symphony",
+    "genres_zh": [
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "与孤儿鸟“小波”展开一次温暖人心的发现之旅，出发去揭开他的身世之谜。跟随这只欢乐蹦跳、喜欢唱歌的小鸟一路前行，引导它完成这趟神奇的旅程，这个世界拥有惊人像素艺术和华丽动画，会根据你的音乐互动而改变！",
+    "release_date": "2019 年 7 月 25 日",
+    "developers": [
+      "Joysteak Studios"
+    ],
+    "name_en": "Songbird Symphony",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ]
+  },
+  "969990": {
+    "appid": "969990",
+    "resolved": true,
+    "name_zh": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+    "genres_zh": [
+      "动作",
+      "冒险",
+      "休闲"
+    ],
+    "short_desc_zh": "孩子们，你们准备好了吗？这款忠实再现《海绵宝宝》奇妙历险记的小众经典游戏回归啦！扮演海绵宝宝、派大星和珊迪，让邪恶的痞老板明白，犯罪的报酬比蟹老板开的工资还要低。想从泛滥成灾的机器人手中拯救比奇堡吗？当然啦！",
+    "release_date": "2020 年 6 月 23 日",
+    "developers": [
+      "Purple Lamp"
+    ],
+    "name_en": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual"
+    ]
+  },
+  "990630": {
+    "appid": "990630",
+    "resolved": true,
+    "name_zh": "The Last Campfire",
+    "genres_zh": [
+      "冒险",
+      "独立"
+    ],
+    "short_desc_zh": "《最后的篝火》（Last Campfire）是一个以冒险为主题的游戏，游戏主线描述的是一个迷失的余烬角色被困在一个谜题世界，为了寻找家园的定义和曲折返乡之旅的故事",
+    "release_date": "2021 年 10 月 7 日",
+    "developers": [
+      "Hello Games"
+    ],
+    "name_en": "The Last Campfire",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ]
   }
 }

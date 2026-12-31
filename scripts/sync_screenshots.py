@@ -258,6 +258,59 @@ def collect_candidates(
                         "priority": 90,
                     })
 
+    # 1b. Steam Cloud cache (downloaded via scripts/fetch_steam_cloud.py)
+    for root_str in sources.get("steam_cloud_roots", []):
+        cloud_root = Path(root_str)
+        if not cloud_root.exists():
+            continue
+        for app_dir in sorted(cloud_root.iterdir()):
+            if not app_dir.is_dir():
+                continue
+            imgs = sorted(
+                f for f in app_dir.iterdir()
+                if f.is_file() and f.suffix.lower() in IMG_EXTS
+            )
+            if not imgs:
+                continue
+            aid = app_dir.name
+            if aid in nonsteam_map:
+                gslug = nonsteam_map[aid]["game_slug"]
+                plat = nonsteam_map[aid]["platform"]
+            elif aid in appid_map:
+                gslug = appid_map[aid]
+                plat = "Steam"
+            elif aid.isdigit():
+                info = resolve_steam_appid(aid, steam_cache)
+                name_en = info.get("name_en") or info.get("name_zh") or f"Steam App {aid}"
+                name_zh = info.get("name_zh") or name_en
+                gslug = slugify(name_en)
+                while gslug in games_cfg and appid_map.get(aid) != gslug:
+                    gslug = f"{gslug}-{aid}"
+                appid_map[aid] = gslug
+                games_cfg[gslug] = {
+                    "name_zh": name_zh,
+                    "name_en": name_en,
+                    "genre": guess_genre_from_steam(info.get("genres_en", [])),
+                    "platform": "Steam",
+                    "tags": info.get("genres_zh", [])[:3],
+                }
+                plat = "Steam"
+                config_dirty = True
+                print(f"  [NEW Steam Cloud AppID] {aid} -> {name_zh} ({gslug})")
+            else:
+                continue
+
+            for f in imgs:
+                claimed_paths.add(str(f.resolve()).lower())
+                candidates.append({
+                    "path": f,
+                    "game_slug": gslug,
+                    "platform": plat,
+                    "collection": "screenshot",
+                    "source_id": f"steam_cloud:{aid}",
+                    "priority": 88,
+                })
+
     # 2. Extra sources
     for src in sources.get("extra_sources", []):
         gslug = src["game_slug"]

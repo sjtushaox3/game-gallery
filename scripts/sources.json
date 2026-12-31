@@ -2,6 +2,9 @@
   "steam_userdata_roots": [
     "D:/steam/userdata"
   ],
+  "steam_cloud_roots": [
+    "E:/game-screenshot-gallery/cloud_cache/steam"
+  ],
   "steam_nonsteam_map": {
     "11512572159499173888": {
       "game_slug": "watch-dogs-2",

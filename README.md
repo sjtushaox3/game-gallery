@@ -23,6 +23,7 @@ game-screenshot-gallery/
 │   └── full/                   # 高清预览图 WebP
 ├── scripts/
 │   ├── sources.json            # 扫描路径配置（支持随时新增文件夹）
+│   ├── fetch_steam_cloud.py    # 拉取 Steam 云端公开截图（需 $env:STEAM_API_KEY）
 │   └── sync_screenshots.py     # 增量扫描、去重、转码与清单生成脚本
 └── update.ps1                  # 一键同步脚本（加 -Push 自动提交并推送）
 ```
