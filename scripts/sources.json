@@ -80,7 +80,7 @@
       "path": "C:/Users/10498/Videos/Captures",
       "glob": "Super Bunny Man*.png",
       "game_slug": "super-bunny-man",
-      "platform": "Xbox Game Bar",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 90
     },
@@ -188,7 +188,7 @@
       "path": "C:/Users/10498/Documents/Rockstar Games/GTA V/videos/clips",
       "glob": "*.jpg",
       "game_slug": "gta-v",
-      "platform": "Rockstar",
+      "platform": "Epic",
       "collection": "clip_thumb",
       "priority": 60
     },
