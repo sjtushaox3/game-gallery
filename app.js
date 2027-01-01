@@ -122,7 +122,7 @@
     const y1 = (st.earliest_date || '').slice(0, 4);
     const y2 = (st.latest_date || '').slice(0, 4);
     els['stat-span'].textContent = y1 && y2 ? (y1 === y2 ? y1 : `${y1}–${y2}`) : '—';
-    els['footer-meta'].textContent = `共 ${st.total_games} 款游戏 · ${st.total_shots} 张截图 · 更新于 ${state.data.updated_at}`;
+    els['footer-meta'].textContent = `${st.total_games} 款 · ${st.total_shots} 张 · 更新于 ${state.data.updated_at}`;
 
     initHeroSlideshow();
     populateSelectors();
@@ -142,7 +142,7 @@
     const slides = [...els['hero-backdrop'].querySelectorAll('.hero-slide')];
     const setActive = (idx) => {
       slides.forEach((s, i) => s.classList.toggle('active', i === idx));
-      els['hero-credit'].textContent = `当前背景：${heroList[idx].name}`;
+      els['hero-credit'].textContent = heroList[idx].name;
     };
     setActive(0);
     if (slides.length > 1) {
@@ -342,7 +342,7 @@
       const games = getFilteredGames();
       const totalShots = games.reduce((acc, g) => acc + g.count, 0);
       els['result-bar'].hidden = false;
-      els['result-summary'].innerHTML = `共找到 <strong>${games.length}</strong> 款游戏 · <strong>${totalShots.toLocaleString()}</strong> 张画面`;
+      els['result-summary'].innerHTML = `<strong>${games.length}</strong> 款游戏 · <strong>${totalShots.toLocaleString()}</strong> 张`;
       els['reset-filters'].hidden = !hasActiveFilter();
 
       if (!games.length) {
@@ -356,7 +356,7 @@
       state.filteredShots = shots;
       state.renderedShotsCount = 0;
       els['result-bar'].hidden = false;
-      els['result-summary'].innerHTML = `当前筛选共 <strong>${shots.length.toLocaleString()}</strong> 张画面`;
+      els['result-summary'].innerHTML = `<strong>${shots.length.toLocaleString()}</strong> 张截图`;
       els['reset-filters'].hidden = !hasActiveFilter();
 
       if (!shots.length) {
@@ -381,7 +381,7 @@
       state.renderedMonthsCount = 0;
 
       els['result-bar'].hidden = false;
-      els['result-summary'].innerHTML = `时光轴共 <strong>${sortedEntries.length}</strong> 个月份 · <strong>${shots.length.toLocaleString()}</strong> 张画面`;
+      els['result-summary'].innerHTML = `<strong>${sortedEntries.length}</strong> 个月 · <strong>${shots.length.toLocaleString()}</strong> 张`;
       els['reset-filters'].hidden = !hasActiveFilter();
 
       if (!sortedEntries.length) {
@@ -443,7 +443,7 @@
     const remaining = state.filteredShots.length - state.renderedShotsCount;
     els['shots-load-more-wrap'].hidden = remaining <= 0;
     if (remaining > 0) {
-      els['btn-load-more'].textContent = `加载更多（剩余 ${remaining.toLocaleString()} 张）`;
+      els['btn-load-more'].textContent = `加载更多（剩 ${remaining.toLocaleString()}）`;
     }
   }
 
@@ -464,7 +464,7 @@
         <article class="timeline-month" data-ym="${escapeHtml(ym)}">
           <div class="timeline-head">
             <h2>${escapeHtml(formatMonthLabel(ym))}</h2>
-            <span class="timeline-count">${shots.length} 张画面 · ${gameCounts.size} 款游戏</span>
+            <span class="timeline-count">${shots.length} 张 · ${gameCounts.size} 款</span>
           </div>
           <div class="timeline-games">${chips}</div>
           <div class="shots-grid">${grid}</div>
@@ -480,7 +480,7 @@
     if (remaining > 0) {
       els['timeline-view'].insertAdjacentHTML(
         'beforeend',
-        `<div class="load-more-wrap timeline-more"><button class="btn btn-ghost" type="button" id="btn-more-months">展开更早月份（剩余 ${remaining} 个月）</button></div>`
+        `<div class="load-more-wrap timeline-more"><button class="btn btn-ghost" type="button" id="btn-more-months">更多月份（剩 ${remaining}）</button></div>`
       );
       $('btn-more-months').addEventListener('click', appendMoreMonths);
     }
@@ -512,7 +512,7 @@
     const tabsHtml = colCounts.size > 1 ? `
       <div class="collection-tabs">
         <button type="button" class="genre-pill${state.detailCollection === 'all' ? ' active' : ''}" data-dcol="all" style="--pill-color:#e8a849">
-          全部内容 <span class="pill-count">${allShots.length}</span>
+          全部 <span class="pill-count">${allShots.length}</span>
         </button>
         ${[...colCounts.entries()].map(([cid, cnt]) => `
           <button type="button" class="genre-pill${state.detailCollection === cid ? ' active' : ''}" data-dcol="${escapeHtml(cid)}" style="--pill-color:${escapeHtml(genre.color)}">
@@ -531,13 +531,13 @@
         <div class="detail-banner-scrim"></div>
         <div class="detail-banner-inner">
           <div>
-            <button type="button" class="detail-back" id="detail-back-btn">← 返回游戏陈列馆</button>
+            <button type="button" class="detail-back" id="detail-back-btn">← 返回</button>
             <h2 class="detail-title">${escapeHtml(g.name_zh)}</h2>
             <p class="detail-en">${escapeHtml(g.name_en)}</p>
             <div class="detail-meta">
               <span class="detail-chip" style="--g-color:${escapeHtml(genre.color)}"><i class="dot"></i>${escapeHtml(genre.name)}</span>
               <span class="detail-chip">${escapeHtml(g.platform)}</span>
-              <span class="detail-chip">${allShots.length} 张画面</span>
+              <span class="detail-chip">${allShots.length} 张</span>
               <span class="detail-chip">${escapeHtml(dateStr)}</span>
               ${g.tags.map((t) => `<span class="detail-chip">${escapeHtml(t)}</span>`).join('')}
             </div>
@@ -676,10 +676,10 @@
     els['lb-game-en'].textContent = g.name_en;
 
     els['lb-meta-list'].innerHTML = `
-      <dt>拍摄时间</dt><dd>${escapeHtml(shot.d)}</dd>
-      <dt>原始尺寸</dt><dd>${shot.w} × ${shot.h}</dd>
-      <dt>来源平台</dt><dd>${escapeHtml(shot.p)}</dd>
-      <dt>内容分类</dt><dd>${escapeHtml(colName)}</dd>
+      <dt>时间</dt><dd>${escapeHtml(shot.d)}</dd>
+      <dt>尺寸</dt><dd>${shot.w} × ${shot.h}</dd>
+      <dt>平台</dt><dd>${escapeHtml(shot.p)}</dd>
+      <dt>分类</dt><dd>${escapeHtml(colName)}</dd>
       <dt>编号</dt><dd><code>${escapeHtml(shot.id)}</code></dd>
     `;
     els['lb-tags'].innerHTML = (g.tags || []).map((t) => `<span>${escapeHtml(t)}</span>`).join('');
@@ -844,9 +844,9 @@
       syncUrlHash(true);
       try {
         await navigator.clipboard.writeText(location.href);
-        showToast('已复制分享链接');
+        showToast('已复制');
       } catch {
-        showToast('请直接复制地址栏链接');
+        showToast('请复制地址栏链接');
       }
     });
     els['lb-filmstrip'].addEventListener('click', (e) => {

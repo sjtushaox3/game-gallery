@@ -1,6 +1,6 @@
-# 游戏截图陈列馆 · Game Gallery
+# 游戏截图 · Game Gallery
 
-个人跨平台游戏截图展示网站，自动收录本机各盘与 Steam 云端中的 **Steam、Epic、Minecraft** 游戏截图，按 **11 种游戏类型**、**3 个平台**与**时间轴**分类展示，并部署在 GitHub Pages 上。
+收录本机各盘与 Steam 云端中的 **Steam / Epic / Minecraft** 游戏截图，按类型、平台和时间浏览，托管于 GitHub Pages。
 
 - 在线访问：<https://sjtushaox3.github.io/game-gallery/>
 - 原图始终保留在原本的磁盘目录中，不会被移动或修改。

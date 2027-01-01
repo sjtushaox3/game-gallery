@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>游戏截图陈列馆 · Game Gallery</title>
-  <meta name="description" content="个人游戏截图归档网站，收录 Steam、Epic、Ubisoft 等多平台截图，按游戏种类与时间轴分类浏览。" />
+  <title>游戏截图 · Game Gallery</title>
+  <meta name="description" content="个人游戏截图归档（Steam / Epic / Minecraft）。" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312141b'/%3E%3Crect x='11' y='16' width='42' height='32' rx='6' fill='none' stroke='%23e8a849' stroke-width='4'/%3E%3Ccircle cx='24' cy='28' r='4' fill='%23e8a849'/%3E%3Cpath d='M16 42l12-11 9 8 6-5 7 8' fill='none' stroke='%23f2f0ea' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -15,22 +15,22 @@
     <div class="container hero-content">
       <div class="hero-eyebrow">
         <span class="dot"></span>
-        <span>PERSONAL SCREENSHOT ARCHIVE</span>
+        <span>GAME SCREENSHOTS</span>
         <span class="hero-credit" id="hero-credit"></span>
       </div>
-      <h1 class="hero-title">游戏截图陈列馆</h1>
-      <p class="hero-subtitle">横跨 Steam、Epic 与 Minecraft 的每一帧定格——按游戏种类、平台与时间整理归档。</p>
+      <h1 class="hero-title">游戏截图</h1>
+      <p class="hero-subtitle">Steam · Epic · Minecraft</p>
       <div class="hero-stats" id="hero-stats">
-        <div class="stat"><strong id="stat-games">—</strong><span>款游戏</span></div>
-        <div class="stat"><strong id="stat-shots">—</strong><span>张画面</span></div>
-        <div class="stat"><strong id="stat-genres">—</strong><span>种类型</span></div>
-        <div class="stat"><strong id="stat-span">—</strong><span>时间跨度</span></div>
+        <div class="stat"><strong id="stat-games">—</strong><span>游戏</span></div>
+        <div class="stat"><strong id="stat-shots">—</strong><span>截图</span></div>
+        <div class="stat"><strong id="stat-genres">—</strong><span>类型</span></div>
+        <div class="stat"><strong id="stat-span">—</strong><span>年份</span></div>
       </div>
       <div class="hero-actions">
-        <button class="btn btn-primary" id="btn-explore-games" type="button">按游戏浏览</button>
-        <button class="btn btn-ghost" id="btn-explore-shots" type="button">全部画面</button>
-        <button class="btn btn-ghost" id="btn-explore-timeline" type="button">时光轴</button>
-        <button class="btn btn-ghost" id="btn-random-shot" type="button" title="随机打开一张截图">随机一张</button>
+        <button class="btn btn-primary" id="btn-explore-games" type="button">按游戏</button>
+        <button class="btn btn-ghost" id="btn-explore-shots" type="button">全部截图</button>
+        <button class="btn btn-ghost" id="btn-explore-timeline" type="button">按时间</button>
+        <button class="btn btn-ghost" id="btn-random-shot" type="button" title="随机一张">随机</button>
       </div>
     </div>
   </header>
@@ -41,30 +41,30 @@
       <div class="toolbar">
         <div class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
-          <input id="search-input" type="search" placeholder="搜索游戏名、英文名、标签、平台…" autocomplete="off" />
+          <input id="search-input" type="search" placeholder="搜索游戏 / 标签 / 平台" autocomplete="off" />
           <button class="clear-btn" id="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
         </div>
 
         <div class="toolbar-controls">
-          <select id="platform-select" aria-label="按平台筛选">
+          <select id="platform-select" aria-label="平台">
             <option value="all">全部平台</option>
           </select>
 
-          <select id="collection-select" aria-label="按内容类型筛选">
-            <option value="all">全部内容</option>
+          <select id="collection-select" aria-label="分类">
+            <option value="all">全部分类</option>
           </select>
 
-          <select id="sort-select" aria-label="排序方式">
-            <option value="count">按截图数量</option>
-            <option value="latest">按最近拍摄</option>
-            <option value="oldest">按最早拍摄</option>
-            <option value="name">按游戏名称</option>
+          <select id="sort-select" aria-label="排序">
+            <option value="count">截图最多</option>
+            <option value="latest">最近</option>
+            <option value="oldest">最早</option>
+            <option value="name">名称</option>
           </select>
 
           <div class="segmented" role="group" aria-label="浏览视图">
             <button type="button" data-view="games" class="active">游戏</button>
-            <button type="button" data-view="shots">画面</button>
-            <button type="button" data-view="timeline">时光轴</button>
+            <button type="button" data-view="shots">截图</button>
+            <button type="button" data-view="timeline">时间</button>
           </div>
         </div>
       </div>
@@ -74,12 +74,12 @@
   <main class="container main-content" id="main-content">
     <div id="loading-state" class="empty-state">
       <div class="spinner" aria-hidden="true"></div>
-      <p>正在加载截图档案…</p>
+      <p>加载中…</p>
     </div>
 
     <div id="error-state" class="empty-state" hidden>
-      <p>无法加载 <code>data/library.json</code>。</p>
-      <p class="muted">若在本地直接双击打开 HTML，请使用本地 HTTP 服务（例如 <code>python -m http.server</code>）或部署到 GitHub Pages。</p>
+      <p>无法加载 <code>data/library.json</code></p>
+      <p class="muted">本地预览请启动 HTTP 服务（<code>python -m http.server</code>）。</p>
     </div>
 
     <!-- Genre/filter summary line -->
@@ -106,21 +106,21 @@
     <section id="timeline-view" class="timeline-view" hidden></section>
 
     <div id="empty-state" class="empty-state" hidden>
-      <p>没有找到匹配的游戏或截图</p>
-      <button class="btn btn-ghost" id="empty-reset-btn" type="button">清除全部筛选条件</button>
+      <p>无匹配结果</p>
+      <button class="btn btn-ghost" id="empty-reset-btn" type="button">重置筛选</button>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>游戏截图陈列馆</strong>
+        <strong>游戏截图</strong>
         <span class="footer-sep">·</span>
-        <span id="footer-meta">持续更新中</span>
+        <span id="footer-meta">—</span>
       </div>
       <div class="footer-links">
-        <span>键盘支持：<kbd>←</kbd> <kbd>→</kbd> 切换 · <kbd>Z</kbd> 缩放 · <kbd>Esc</kbd> 关闭</span>
-        <a href="https://github.com/sjtushaox3/game-gallery" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        <span><kbd>←</kbd> <kbd>→</kbd> 切换 · <kbd>Z</kbd> 缩放 · <kbd>Esc</kbd> 关闭</span>
+        <a href="https://github.com/sjtushaox3/game-gallery" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
@@ -168,12 +168,12 @@
         <dl class="lb-meta-list" id="lb-meta-list"></dl>
         <div class="lb-tags" id="lb-tags"></div>
         <div class="lb-sidebar-actions">
-          <button class="btn btn-primary btn-sm" id="lb-goto-game" type="button">查看该游戏全部截图</button>
+          <button class="btn btn-primary btn-sm" id="lb-goto-game" type="button">打开该游戏</button>
           <div class="lb-btn-row">
-            <a class="btn btn-ghost btn-sm" id="lb-open-raw" target="_blank" rel="noopener">新标签打开</a>
-            <a class="btn btn-ghost btn-sm" id="lb-download" download>下载图片</a>
+            <a class="btn btn-ghost btn-sm" id="lb-open-raw" target="_blank" rel="noopener">原图</a>
+            <a class="btn btn-ghost btn-sm" id="lb-download" download>下载</a>
           </div>
-          <button class="btn btn-ghost btn-sm" id="lb-copy-link" type="button">复制分享链接</button>
+          <button class="btn btn-ghost btn-sm" id="lb-copy-link" type="button">复制链接</button>
         </div>
       </aside>
     </div>
