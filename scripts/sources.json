@@ -62,7 +62,7 @@
       "path": "C:/Users/10498/Pictures/UbisoftConnect/Riders Republic Steam",
       "glob": "*.jpg",
       "game_slug": "riders-republic",
-      "platform": "Ubisoft",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 80
     },
@@ -89,7 +89,7 @@
       "path": "C:/Users/10498/Documents/Battlefield V/Screenshots",
       "glob": "*.*",
       "game_slug": "battlefield-v",
-      "platform": "EA",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 100
     },
@@ -98,7 +98,7 @@
       "path": "C:/Users/10498/Documents/BioWare/Mass Effect Legendary Edition/ScreenShots",
       "glob": "*.*",
       "game_slug": "mass-effect-legendary-edition",
-      "platform": "EA",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 110
     },
@@ -116,7 +116,7 @@
       "path": "C:/Users/10498/Documents/Need for Speed Heat/Screenshots",
       "glob": "*.*",
       "game_slug": "need-for-speed-heat",
-      "platform": "EA",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 100
     },

@@ -294,7 +294,7 @@
       "name_zh": "质量效应 传奇版",
       "name_en": "Mass Effect Legendary Edition",
       "genre": "rpg",
-      "platform": "Steam / EA",
+      "platform": "Steam",
       "tags": [
         "科幻",
         "太空歌剧",
@@ -723,7 +723,7 @@
       "name_zh": "极品飞车：热度",
       "name_en": "Need for Speed Heat",
       "genre": "racing-sports",
-      "platform": "EA",
+      "platform": "Steam",
       "tags": [
         "霓虹",
         "街头竞速",
@@ -734,7 +734,7 @@
       "name_zh": "极限国度",
       "name_en": "Riders Republic",
       "genre": "racing-sports",
-      "platform": "Steam / Ubisoft",
+      "platform": "Steam",
       "tags": [
         "极限运动",
         "开放世界",
@@ -768,7 +768,7 @@
       "name_zh": "战地风云5",
       "name_en": "Battlefield V",
       "genre": "shooter",
-      "platform": "EA",
+      "platform": "Steam",
       "tags": [
         "二战",
         "FPS",
