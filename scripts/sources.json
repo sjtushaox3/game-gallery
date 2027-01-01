@@ -8,7 +8,7 @@
   "steam_nonsteam_map": {
     "11512572159499173888": {
       "game_slug": "watch-dogs-2",
-      "platform": "Ubisoft"
+      "platform": "Epic"
     },
     "12195686364330590208": {
       "game_slug": "mafia-definitive-edition",
@@ -71,7 +71,7 @@
       "path": "C:/Users/10498/Pictures/UbisoftConnect/看门狗2",
       "glob": "*.jpg",
       "game_slug": "watch-dogs-2",
-      "platform": "Ubisoft",
+      "platform": "Epic",
       "collection": "screenshot",
       "priority": 85
     },
@@ -170,7 +170,7 @@
       "path": "C:/Users/10498/Documents/My Games/Watch_Dogs 2/LocalStorage0",
       "glob": "*.jpg",
       "game_slug": "watch-dogs-2",
-      "platform": "Ubisoft",
+      "platform": "Epic",
       "collection": "ingame_album",
       "priority": 70
     },
@@ -198,7 +198,7 @@
         "C:/Users/10498/Pictures/Screenshots/屏幕截图 2024-07-23 212455.png"
       ],
       "game_slug": "far-cry-5",
-      "platform": "Ubisoft",
+      "platform": "Steam",
       "collection": "screenshot",
       "priority": 100
     },
@@ -230,7 +230,7 @@
         "C:/Users/10498/OneDrive/图片/屏幕快照/2024-06-26 (4).png"
       ],
       "game_slug": "watch-dogs-2",
-      "platform": "Ubisoft",
+      "platform": "Epic",
       "collection": "screenshot",
       "priority": 105
     }
