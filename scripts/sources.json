@@ -161,7 +161,7 @@
       "path": "C:/HMCL-3.5.5/externalgames/雾中人something is wrong/versions/Something is wrong 2.7-1/screenshots",
       "glob": "*.png",
       "game_slug": "minecraft-something-is-wrong",
-      "platform": "Minecraft (HMCL)",
+      "platform": "Minecraft",
       "collection": "screenshot",
       "priority": 100
     },
