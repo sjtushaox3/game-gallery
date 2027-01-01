@@ -25,7 +25,7 @@
       "path": "C:/Users/10498/Pictures/Screenshots",
       "glob": "screenshot_*.png",
       "game_slug": "uncharted-legacy-of-thieves",
-      "platform": "本地/PC",
+      "platform": "Epic",
       "collection": "screenshot",
       "priority": 100
     },
@@ -34,7 +34,7 @@
       "path": "C:/Users/10498/Saved Games/Uncharted Legacy of Thieves Collection/screenshots",
       "glob": "*.png",
       "game_slug": "uncharted-legacy-of-thieves",
-      "platform": "本地/PC",
+      "platform": "Epic",
       "collection": "screenshot",
       "priority": 100
     },
